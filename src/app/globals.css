@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --brand: #0b3b8c;
+  --brand-deep: #082d6b;
+  --brand-soft: #eff6ff;
+  --accent: #1d4ed8;
+  --page: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --input: #f0f2f5;
+  --input-border: #dddfe2;
+}
+
+@theme inline {
+  --color-brand: var(--brand);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-soft: var(--brand-soft);
+  --color-accent: var(--accent);
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--page);
+  color: var(--text);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+.card-shadow {
+  box-shadow: 0 8px 24px rgba(9, 30, 66, 0.07);
+}
+
+.brand-input {
+  background: var(--input);
+  border: 1px solid var(--input-border);
+  color: #1c1e21;
+}
+
+.brand-input::placeholder {
+  color: #adb5bd;
+}
+
+.brand-input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(11, 59, 140, 0.12);
+}

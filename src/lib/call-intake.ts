@@ -1,0 +1,61 @@
+export const MLANG_BARANGAYS = [
+  "Poblacion A",
+  "Poblacion B",
+  "Bagontapay",
+  "Bialong",
+  "Buayan",
+  "Calunasan",
+  "Dalipe",
+  "Dugong",
+  "Dungo-an",
+  "Gaunan",
+  "Inas",
+  "Katipunan",
+  "La Suerte",
+  "Lika",
+  "Magallon",
+  "Malayan",
+  "New Antique",
+  "New Barbaza",
+  "New Bugasong",
+  "New Consolacion",
+  "New Culasi",
+  "New Esperanza",
+  "New Iloilo",
+  "New Janiuay",
+  "New Kalibo",
+  "New Lawa-an",
+  "New Rizal",
+  "Nueva Vida",
+  "Pagsangahan",
+  "Palakat",
+  "Palma-Perez",
+  "Pulang Lupa",
+  "Sangat",
+  "Tapodoc",
+  "Tawantawan",
+  "Tibao",
+  "Ugpay",
+  "Outside M'lang",
+] as const;
+
+export const INCIDENT_TYPES = [
+  "Medical",
+  "Fire",
+  "Flood",
+  "Accident",
+  "Crime",
+  "Rescue",
+  "Vehicular",
+  "Others",
+] as const;
+
+export const CALL_CHANNELS = ["Hotline", "Radio", "Walk-in"] as const;
+export const CALL_PRIORITIES = ["Routine", "Urgent", "Critical"] as const;
+export const INJURY_LEVELS = ["None", "Minor", "Serious", "Unknown"] as const;
+export const CALL_ACTIONS = [
+  "Dispatch unit",
+  "Monitor / stand by",
+  "Advice given",
+  "Referred to other agency",
+] as const;
